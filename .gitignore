@@ -1,0 +1,4 @@
+*.log
+.storage/
+.backup/
+_pycache_/
